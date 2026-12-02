@@ -11,7 +11,7 @@ body {
     font-family: Arial, sans-serif;
 }
 .container{
-    margin: 150px auto;
+    margin: 50px auto;
     width: 750px;
     height: 500px;
     border: 1px solid gray;
@@ -21,6 +21,7 @@ body {
 .trackerHeader{
     margin: 20px auto;
     text-align: center;
+    border-bottom: 1px solid gray;
 }
 .trackerNavmenu{
     display: flex;
